@@ -2,12 +2,12 @@
 
 ```
 ╔══════════════════════════════════════════════════════════╗
-║          FUTURES MARKET  //  ALGO TRADE  //  BYBIT       ║
+║       FUTURES and PERPETUAL MARKET  //  ALGO TRADE       ║
 ╚══════════════════════════════════════════════════════════╝
 ```
 
 # ⚡ Mickeyy Moss
-### `@calledkeyy` — Algorithmic Futures Trader
+### `@calledkeyy` — Algorithmic Trader
 
 [![Visitors](https://komarev.com/ghpvc/?username=calledkeyy&color=00e676&style=flat-square&label=VISITORS)](https://github.com/calledkeyy)
 [![GitHub followers](https://img.shields.io/github/followers/calledkeyy?style=flat-square&color=00e676&labelColor=0d1117&label=FOLLOWERS)](https://github.com/calledkeyy)
@@ -23,8 +23,8 @@ class AlgoTrader:
         self.handle     = "@calledkeyy"
         self.market     = "Futures Market"
         self.exchange   = "Bybit"
-        self.stack      = ["Python", "Pine Script", "Algo/Quant"]
-        self.strategies = ["EMA-RSI Confluence", "Auto Screening", "AI Market Making"]
+        self.stack      = ["Python", "Rust", "C", "Pine Script", "Algo/Quant"]
+        self.strategies = ["High Frequency Trading", "Auto Screening", "AI Market Making", "Auction Market Theory", "EMA-RSI Confluence"]
         self.status     = "🟢 LIVE — Building automated systems"
 ```
 
