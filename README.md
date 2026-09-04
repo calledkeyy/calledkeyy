@@ -28,15 +28,6 @@ class AlgoTrader:
         self.status     = "🟢 LIVE — Building automated systems"
 ```
 
----
-
-## 🖥️ Pinned Projects
-
-| Repo | Description | Lang |
-|------|-------------|------|
-| [**Indicator-Trading---EMA-RSI**](https://github.com/calledkeyy/Indicator-Trading---EMA-RSI) | TradingView indicator berbasis EMA & RSI untuk entry signal futures | ![Pine Script](https://img.shields.io/badge/Pine_Script-89e051?style=flat-square&logoColor=black) |
-| [**Bot-Auto-Screening-Bybit**](https://github.com/calledkeyy/Bot-Auto-Screening-Bybit) | Bot screener otomatis untuk pasar futures Bybit | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) |
-| **aimarketmaker** *(private)* | AI-powered market maker engine untuk otomatisasi order | ![Python](https://img.shields.io/badge/Python-3572A5?style=flat-square&logo=python&logoColor=white) |
 
 ---
 
@@ -70,13 +61,6 @@ class AlgoTrader:
 
 ---
 
-<div align="center">
 
-```
-▸ EMA / RSI Indicators    ▸ AI Market Maker
-▸ Bybit Auto Screening    ▸ Futures Automation
-```
-
-*"Automate the edge. Execute without emotion."*
 
 </div>
